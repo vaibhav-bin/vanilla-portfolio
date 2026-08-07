@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaibhav's // Portfolio</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="antialiased">
+
+  <!-- Background Scanlines -->
+  <div class="scanlines"></div>
+
+  <!-- Desktop Sidebar Navigation -->
+  <aside class="sidebar">
+    <div>
+      <!-- Brand -->
+      <a href="#hero" class="brand">
+        <span>VAIBHAV.S</span>
+        <span class="red-dot"></span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="nav-container">
+        <ul class="nav-list">
+          <li>
+            <a href="#hero" class="nav-link active-nav-link" data-section="hero">
+              [ 00 ] START
+            </a>
+          </li>
+          <li>
+            <a href="#education" class="nav-link" data-section="education">
+              [ 01 ] EDUCATION
+            </a>
+          </li>
+          <li>
+            <a href="#skills" class="nav-link" data-section="skills">
+              [ 02 ] CAPABILITY
+            </a>
+          </li>
+          <li>
+            <a href="#projects" class="nav-link" data-section="projects">
+              [ 03 ] PROJECTS
+            </a>
+          </li>
+          <li>
+            <a href="#achievements" class="nav-link" data-section="achievements">
+              [ 04 ] MILESTONES
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Sidebar Actions -->
+    <div class="sidebar-actions">
+      <div class="action-btn-group">
+        <a id="open-resume-btn" href="https://drive.google.com/file/d/1_P5MiL9DYCRSgToghWoPACt6ZrmDm6-C/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <span>RESUME.PDF</span>
+          <i data-lucide="file-text"></i>
+        </a>
+        <button id="open-terminal-btn" class="btn">
+          <span>LAUNCH_CLI</span>
+          <i data-lucide="terminal" class="accent-icon"></i>
+        </button>
+        <button id="open-contact-btn" class="btn">
+          <span>DISPATCH</span>
+          <i data-lucide="mail"></i>
+        </button>
+      </div>
+
+      <div class="meta-label">
+        <div>CHENNAI, IN</div>
+        <div class="accent-text">2026.V2 PROTOCOL</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Mobile Top Header -->
+  <header class="mobile-header">
+    <nav class="mobile-nav">
+      <a href="#hero" class="brand">
+        <span>VAIBHAV S</span>
+        <span class="red-dot"></span>
+      </a>
+
+      <div class="mobile-actions">
+        <button id="mobile-terminal-btn" class="icon-btn" title="Launch Terminal CLI">
+          <i data-lucide="terminal" class="accent-icon"></i>
+        </button>
+        <button id="mobile-menu-toggle" class="icon-btn" aria-label="Toggle Navigation Menu">
+          <i data-lucide="menu" id="menu-icon"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="mobile-menu hidden">
+      <div class="mobile-links">
+        <a href="#hero" class="mobile-link active-mobile-link" data-section="hero">[ 00 ] START</a>
+        <a href="#education" class="mobile-link" data-section="education">[ 01 ] EDUCATION</a>
+        <a href="#skills" class="mobile-link" data-section="skills">[ 02 ] CAPABILITY</a>
+        <a href="#projects" class="mobile-link" data-section="projects">[ 03 ] PROJECTS</a>
+        <a href="#achievements" class="mobile-link" data-section="achievements">[ 04 ] MILESTONES</a>
+      </div>
+
+      <div class="mobile-drawer-actions">
+        <a id="mobile-resume-btn" href="https://drive.google.com/file/d/1_P5MiL9DYCRSgToghWoPACt6ZrmDm6-C/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <span>RESUME</span>
+        </a>
+        <button id="mobile-contact-btn" class="btn">
+          <span>CONTACT</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-container">
+        <!-- Accent Label -->
+        <div class="hero-label">
+          <span class="red-dot animate-pulse"></span>
+          <span id="hero-status">System_Ready // Intern_Available</span>
+        </div>
+
+        <!-- Display Title -->
+        <h1 class="hero-title">
+          Architecting <span class="dim-text">Future Systems</span> Through Intelligence.
+        </h1>
+
+        <!-- Bio Paragraph -->
+        <p id="hero-bio" class="hero-bio"></p>
+
+        <!-- Button Group -->
+        <div class="hero-buttons">
+          <a id="hero-resume-btn" href="https://drive.google.com/file/d/1_P5MiL9DYCRSgToghWoPACt6ZrmDm6-C/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i data-lucide="file-text"></i>
+            <span>Resume.pdf</span>
+          </a>
+          <button id="hero-terminal-btn" class="btn">
+            <i data-lucide="terminal" class="accent-icon"></i>
+            <span>Launch_CLI</span>
+          </button>
+          <button id="hero-contact-btn" class="btn">
+            <i data-lucide="mail"></i>
+            <span>Dispatch</span>
+          </button>
+        </div>
+
+        <!-- Contact & Social Links -->
+        <div class="hero-footer">
+          <div class="hero-meta-item">
+            <span class="meta-title">LOCATION:</span>
+            <span id="hero-location"></span>
+          </div>
+
+          <div class="hero-meta-item">
+            <span class="meta-title">EMAIL:</span>
+            <a id="hero-email-link" class="email-link"></a>
+            <button id="copy-email-btn" class="icon-btn-small" title="Copy Email Address">
+              <i data-lucide="copy" id="copy-email-icon"></i>
+            </button>
+          </div>
+
+          <div class="hero-socials" id="hero-socials-container">
+            <!-- Social links dynamically rendered -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. Education Section -->
+    <section id="education" class="education-section">
+      <h2 class="section-title">01. Education</h2>
+      <div class="education-grid" id="education-grid">
+        <!-- Rendered dynamically -->
+      </div>
+    </section>
+
+    <!-- 02. Capability / Skills Section -->
+    <section id="skills" class="skills-section">
+      <h2 class="section-title">02. Capability</h2>
+      <div class="skills-grid">
+        
+        <!-- Languages Card -->
+        <div class="skills-card">
+          <div>
+            <div class="skills-card-header">Languages</div>
+            <ul class="skills-list" id="languages-list">
+              <!-- Rendered dynamically -->
+            </ul>
+          </div>
+          <div class="skills-card-footer">HIGH-PERFORMANCE LOGIC // POLYGLOT</div>
+        </div>
+
+        <!-- Frameworks Card -->
+        <div class="skills-card">
+          <div>
+            <div class="skills-card-header">Frameworks & Tools</div>
+            <ul class="skills-list" id="frameworks-list">
+              <!-- Rendered dynamically -->
+            </ul>
+          </div>
+          <div class="skills-card-footer">FULL-STACK & DEVOPS // MODERN ECOSYSTEM</div>
+        </div>
+
+        <!-- Coursework Card -->
+        <div class="skills-card font-brutalist">
+          <div>
+            <div class="skills-card-header">Relevant Coursework</div>
+            <div class="skills-brutalist-title">Core Computer Science Foundations</div>
+            <ul class="coursework-list" id="coursework-list">
+              <!-- Rendered dynamically -->
+            </ul>
+          </div>
+          <div class="skills-card-footer">ACADEMIC VERIFIED // ST. JOSEPH & IIT MADRAS</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 03. Projects Section -->
+    <section id="projects" class="projects-section">
+      <h2 class="section-title">03. Projects</h2>
+      <div class="projects-grid" id="projects-grid">
+        <!-- Rendered dynamically -->
+      </div>
+    </section>
+
+    <!-- 04. Milestones Section -->
+    <section id="achievements" class="milestones-section">
+      <h2 class="section-title">04. Milestones</h2>
+      <div class="milestones-container">
+        <div class="milestones-list" id="milestones-list">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <!-- Leadership & Extra-Curriculars Box -->
+        <div class="leadership-box">
+          <div class="leadership-header">LEADERSHIP & ENGAGEMENTS</div>
+          <div class="leadership-body">
+            <p>Member, House of Programming Expertise & Advisory Bureau of Higher Studies @ St. Joseph's Institute of Technology</p>
+            <p>Represented East Singhbhum (Jamshedpur) District in CISCE Zonals Chess Tournament (2022)</p>
+            <p id="opensource-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-meta">Technical_Minimalism // Version_2026.0</div>
+      
+      <div class="footer-email">
+        <a id="footer-email-link" class="footer-email-link">Email Protocol</a>
+        <span class="red-dot"></span>
+      </div>
+
+      <div class="footer-socials" id="footer-socials-container">
+        <!-- Dynamically rendered -->
+      </div>
+
+      <div class="footer-actions">
+        <button id="footer-terminal-btn" class="footer-btn">[LAUNCH_CLI]</button>
+        <button id="footer-contact-btn" class="footer-btn">[DISPATCH_MSG]</button>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ================= MODALS & OVERLAYS ================= -->
+
+
+
+
+  <!-- Terminal CLI Modal -->
+  <div id="terminal-modal" class="modal-overlay hidden">
+    <div class="modal-container max-w-3xl h-[600px]">
+      <!-- Header -->
+      <div class="modal-header bg-dark-header">
+        <div class="modal-title-container">
+          <span class="red-dot"></span>
+          <span class="modal-title-text font-mono">
+            <i data-lucide="terminal" class="accent-icon"></i>
+            TERMINAL // VAIBHAV_OS_V2024.0
+          </span>
+        </div>
+        <button class="modal-close-btn" data-close="terminal-modal">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <!-- Terminal Body Logs -->
+      <div class="terminal-logs" id="terminal-logs">
+        <!-- Populated via script -->
+      </div>
+
+      <!-- Input Prompt Form -->
+      <form id="terminal-form" class="terminal-form">
+        <span class="terminal-prompt-user">guest@vaibhav-monolith:~$</span>
+        <input type="text" id="terminal-input" placeholder="Type command ('help', 'projects', 'skills', 'contact')..." autocomplete="off" autofocus>
+        <button type="submit" class="terminal-submit-btn">
+          <i data-lucide="corner-down-left"></i>
+        </button>
+      </form>
+
+      <!-- Footer -->
+      <div class="terminal-footer">
+        <span>CLI PROTOCOL ONLINE</span>
+        <span>PRESS ESC TO DISMISS</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Modal -->
+  <div id="contact-modal" class="modal-overlay hidden">
+    <div class="modal-container max-w-xl">
+      <!-- Header -->
+      <div class="modal-header">
+        <div class="modal-title-container">
+          <span class="red-dot"></span>
+          <span class="modal-title-text">
+            <i data-lucide="mail" class="accent-icon"></i>
+            DIRECT_DISPATCH // CONTACT
+          </span>
+        </div>
+        <button class="modal-close-btn" data-close="contact-modal">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <!-- Content Body -->
+      <div class="modal-body p-6 md:p-8 space-y-6">
+        <!-- Direct Email Card -->
+        <div class="email-dispatch-card">
+          <div class="email-dispatch-info">
+            <span class="email-card-label">DIRECT EMAIL ADDRESS</span>
+            <a id="contact-email-link" class="email-card-link"></a>
+          </div>
+          <button id="contact-copy-email-btn" class="btn btn-outlined">
+            <i data-lucide="copy" id="contact-copy-icon"></i>
+            <span id="contact-copy-text">COPY</span>
+          </button>
+        </div>
+
+        <!-- Social Media Hub -->
+        <div class="socials-hub-card">
+          <div class="socials-hub-header">SOCIAL MEDIA NETWORK</div>
+          <div class="socials-hub-grid" id="contact-socials-grid">
+            <!-- Dynamically populated social cards -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="modal-footer text-gray-500">
+        <span id="contact-footer-location">LOCATION: CHENNAI, INDIA</span>
+        <span id="contact-system-time">SYSTEM_TIME: --:--:--</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
